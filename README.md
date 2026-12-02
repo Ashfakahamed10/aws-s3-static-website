@@ -1,77 +1,55 @@
-# ☁️ AWS S3 Static Website Hosting – Personal Portfolio
+# Ashfak | Cloud & DevOps Portfolio
 
-## 👋 Project Overview
+## Project Overview
 
-Welcome to my personal portfolio website!
+This is my personal portfolio website, built to showcase my journey, technical skills, learning progress, and practical projects in Cloud Computing and DevOps.
 
-This is my Cloud Computing and DevOps project, where I designed and deployed a responsive personal portfolio website using **HTML, CSS and Amazon Web Services (AWS) S3 Static Website Hosting**.
+The website is designed using HTML5 and CSS3 and deployed using Amazon S3 Static Website Hosting.
 
-The portfolio introduces my background, education, technical skills, learning journey and practical projects in Cloud Computing and DevOps.
+## Live Portfolio
 
-## 🌐 Live Website
+[Visit My Live Portfolio](http://ashfak-cloud-website-2026.s3-website-ap-southeast-2.amazonaws.com)
 
-[**Visit My Live Portfolio**](http://ashfak-cloud-website-2026.s3-website-ap-southeast-2.amazonaws.com)
+## Features
 
-## 🛠️ Technologies Used
+- Professional responsive design
+- Personal introduction and education details
+- Technical skills section
+- Featured projects section
+- Contact and GitHub links
+- Dark theme with modern styling
+
+## Technologies Used
 
 - HTML5 – Website structure
 - CSS3 – Styling and responsive design
 - Amazon S3 – Static website hosting
-- GitHub – Source code management and version control
+- GitHub – Source code management
 
-## ☁️ AWS Implementation
+## AWS Deployment
 
-The website was deployed using Amazon S3.
+- Created an Amazon S3 bucket.
+- Enabled static website hosting.
+- Uploaded `index.html` and `style.css`.
+- Configured public access and website permissions.
+- Tested the live website endpoint.
 
-The implementation involved:
+## What I Learned
 
-1. Creating an Amazon S3 bucket.
-2. Uploading website files (`index.html` and `style.css`).
-3. Enabling static website hosting.
-4. Configuring the required public access settings.
-5. Setting up a bucket policy for public read access.
-6. Accessing and testing the website through the S3 website endpoint.
-
-## ✨ Website Features
-
-- Professional dark-themed design.
-- Responsive navigation menu.
-- Personal introduction and education details.
-- Technical skills section.
-- Featured project showcase.
-- GitHub and LinkedIn profile links.
-- Responsive layout for different screen sizes.
-
-## 📚 What I Learned
-
-Through this project, I gained practical experience in:
-
-- Understanding cloud computing fundamentals.
+- Creating and styling a responsive website.
 - Hosting a static website using Amazon S3.
-- Working with S3 buckets and objects.
-- Understanding bucket permissions and access policies.
-- Connecting HTML and CSS files.
-- Managing project source code using GitHub.
-- Deploying and testing a website in the cloud.
+- Understanding S3 bucket configuration and permissions.
+- Managing project files using GitHub.
+- Deploying a website to the cloud.
 
-## 🚀 Future Improvements
-
-- Configure HTTPS using Amazon CloudFront.
-- Add more cloud and DevOps projects.
-- Improve website performance and accessibility.
-- Explore automated deployment workflows.
-
-## 👨‍💻 Project Author
+## Project Author
 
 **Ashfak Ahamed**
 
-Cloud Computing & DevOps Learner
-
+Management and Information Technology Undergraduate  
 University of Kelaniya, Sri Lanka
 
-- GitHub: [Ashfakahamed10](https://github.com/Ashfakahamed10)
-- LinkedIn: [Ashfak Ahamed](https://www.linkedin.com/in/ashfak-ahamed-27005839a/)
+Cloud Computing & DevOps Learner
 
----
-
-*Learning. Building. Deploying. Improving.*
+[GitHub Profile](https://github.com/Ashfakahamed10)  
+[LinkedIn Profile](https://www.linkedin.com/in/ashfak-ahamed-27005839a/)
